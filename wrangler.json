@@ -36,10 +36,6 @@
 		{
 			"pattern": "namoussi.yayaoui.com",
 			"custom_domain": true
-		},
-		{
-			"pattern": "cv.silush.com",
-			"custom_domain": true
 		}
 	]
 }
